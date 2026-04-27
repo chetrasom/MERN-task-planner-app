@@ -1,0 +1,60 @@
+📅 Date: 25/04/2026 ✅
+📅 Date: 25/04/2026 ✅
+📅 Date: 25/04/2026 ✅
+
+🎯✅⭐
+
+⭐==============================================⭐
+
+I. Backend:
+
+✅🎯1. Backend Installation & Install Express:
+    ✔️> Project Structure
+
+    ✔️> Backend Setup (Express + MongoDB):
+        + Initial project:
+            # npm init -y
+            # npm install express mongoose cors dotenv
+            # npm install nodemon --save-dev
+
+        + server.js
+
+✅🎯2. Database Installation & Connection to Server:
+    ✔️+ Create MongoDB Atlas account and cluster
+    ✔️+ Create .env file and add MongoDB connection string
+    ✔️+ Connect to MongoDB in server.js - /config/db.js
+
+✅🎯3. Define Task Model:
+    ✔️+ Create Todo Model =>/model/task.model.js
+
+✅🎯4. CRUD Operations:
+    > Create Routes
+    > Controllers Logic
+    > Connect Routes to Server.js
+    > REST API Endpoints with Controller logic:
+        + Create Task - POST /api/tasks
+        + Get All Tasks - GET /api/tasks
+        + Get Single Task - GET /api/tasks/:id
+        + Update Task - PUT /api/tasks/:id
+        + Delete Task - DELETE /api/tasks/:id
+
+    > POSTMAN setup and Test API
+
+II. Frontend:
+✅🎯1. Design Interface
+
+✅🎯2. Install Axios And Fetch The API:
+    ✔️+ Install Axios = # npm i axios
+    ✔️+ Toastify = # npm i react-toastify
+    ✔️+ Setup baseURL
+
+✅🎯3. Apply CORS in backend:
+
+✅🎯4. Data fetching
+✅🎯5. Create A New Task with ORDER DESC
+✅🎯6. Delete Task
+✅🎯7. Update Task
+✅🎯8. Clear all Tasks
+✅🎯9. Push to GitHub
+
+==> Completed
